@@ -1,0 +1,8 @@
+vector database -> embedding data(floating values)
+
+pinecone vb -> cloud
+
+api-key
+index->
+
+

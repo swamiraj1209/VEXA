@@ -1,0 +1,7 @@
+iphone 16
+colour: white
+storage:256gb
+desc->
+rating-
+
+10 train -> test
